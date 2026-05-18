@@ -3,9 +3,10 @@
 @tailwind utilities;
 
 :root {
-  --app-bg-gradient: linear-gradient(140deg, #f0f7ff 0%, #f6fbf3 55%, #fff7e6 100%);
+  /* Sky → grass → dirt, like looking at a Minecraft landscape */
+  --app-bg-gradient: linear-gradient(170deg, #87CEEB 0%, #5D9A2F 55%, #6B4226 100%);
   --app-bg-image: url('/retrobackground.png');
-  --app-bg-overlay: rgba(255, 255, 255, 0.72);
+  --app-bg-overlay: rgba(240, 248, 230, 0.78);
 }
 
 body {

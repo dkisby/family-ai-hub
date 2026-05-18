@@ -65,7 +65,7 @@ function AuthenticatedApp() {
     return (
       <div className="flex items-center justify-center h-screen">
         <div className="text-center">
-          <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-blue-600 mx-auto mb-4"></div>
+          <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-green-600 mx-auto mb-4"></div>
           <p className="text-gray-600">Loading...</p>
         </div>
       </div>
@@ -101,7 +101,7 @@ function AuthenticatedApp() {
                   console.error("API consent error:", error);
                 })
               }
-              className="px-6 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors"
+              className="px-6 py-2 bg-green-700 text-white rounded-lg hover:bg-green-800 transition-colors"
             >
               Grant API Access
             </button>
@@ -130,7 +130,7 @@ function AppContent() {
                 console.error("Login error:", error);
               })
             }
-            className="px-6 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors"
+            className="px-6 py-2 bg-green-700 text-white rounded-lg hover:bg-green-800 transition-colors"
           >
             Sign In
           </button>
