@@ -372,17 +372,17 @@ export const ChatUI: React.FC<ChatUIProps> = ({ authToken, preferenceKey }) => {
   };
 
   return (
-    <div className="flex flex-col h-screen bg-slate-50/80 backdrop-blur-sm">
-      <div className="border-b border-gray-200/80 bg-white/85 p-4">
-        <h1 className="text-2xl font-bold text-gray-900">Chat</h1>
-        <p className="text-sm text-gray-500">Powered by Foundry</p>
+    <div className="flex flex-col h-screen bg-green-50/80 backdrop-blur-sm">
+      <div className="border-b border-green-800/60 bg-green-800/90 p-4">
+        <h1 className="text-2xl font-bold text-white">⛏️ Chat</h1>
+        <p className="text-sm text-green-200">Powered by Foundry</p>
       </div>
 
-      <div className="border-b border-gray-200/80 bg-white/80 p-3">
-        <div className="mx-auto max-w-5xl rounded-xl border border-slate-200 bg-slate-50/90 p-3 shadow-sm">
+      <div className="border-b border-green-800/40 bg-green-900/20 p-3">
+        <div className="mx-auto max-w-5xl rounded-xl border border-green-700/50 bg-green-50/90 p-3 shadow-sm">
           <div className="mb-3 flex items-center justify-between gap-2">
-            <h2 className="text-sm font-semibold uppercase tracking-wide text-slate-700">Tools</h2>
-            <span className="text-xs text-slate-500">Open one tool at a time</span>
+            <h2 className="text-sm font-semibold uppercase tracking-wide text-green-800">Tools</h2>
+            <span className="text-xs text-green-700">Open one tool at a time</span>
           </div>
 
           <div className="mb-3 flex flex-wrap gap-2">
@@ -392,7 +392,7 @@ export const ChatUI: React.FC<ChatUIProps> = ({ authToken, preferenceKey }) => {
               className={`rounded-full px-3 py-1.5 text-sm font-semibold transition-colors ${
                 activeToolTab === "plant"
                   ? "bg-emerald-700 text-white"
-                  : "bg-white text-slate-700 hover:bg-emerald-100"
+                  : "bg-white text-green-800 hover:bg-emerald-100"
               }`}
             >
               Plant Assistant
@@ -402,8 +402,8 @@ export const ChatUI: React.FC<ChatUIProps> = ({ authToken, preferenceKey }) => {
               onClick={() => setActiveToolTab("minecraft")}
               className={`rounded-full px-3 py-1.5 text-sm font-semibold transition-colors ${
                 activeToolTab === "minecraft"
-                  ? "bg-blue-700 text-white"
-                  : "bg-white text-slate-700 hover:bg-blue-100"
+                  ? "bg-sky-600 text-white"
+                  : "bg-white text-green-800 hover:bg-sky-100"
               }`}
             >
               Minecraft Assistant
@@ -414,7 +414,7 @@ export const ChatUI: React.FC<ChatUIProps> = ({ authToken, preferenceKey }) => {
               className={`rounded-full px-3 py-1.5 text-sm font-semibold transition-colors ${
                 activeToolTab === "locations"
                   ? "bg-amber-700 text-white"
-                  : "bg-white text-slate-700 hover:bg-amber-100"
+                  : "bg-white text-green-800 hover:bg-amber-100"
               }`}
             >
               MC GPS
@@ -483,7 +483,7 @@ export const ChatUI: React.FC<ChatUIProps> = ({ authToken, preferenceKey }) => {
           )}
 
           {activeToolTab === "minecraft" && (
-            <div className="rounded-lg border border-blue-200 bg-blue-50 p-3">
+            <div className="rounded-lg border border-sky-300 bg-sky-50 p-3">
               <p className="text-sm text-slate-700 mb-2">
                 Ask about crafting, redstone, builds, commands, and survival tips.
               </p>
@@ -536,7 +536,7 @@ export const ChatUI: React.FC<ChatUIProps> = ({ authToken, preferenceKey }) => {
                     type="button"
                     onClick={handleAskMinecraft}
                     disabled={!minecraftQuestion.trim() || minecraftLoading}
-                    className="px-4 py-2 bg-blue-700 text-white rounded-lg hover:bg-blue-800 disabled:opacity-50 disabled:cursor-not-allowed text-sm"
+                    className="px-4 py-2 bg-sky-600 text-white rounded-lg hover:bg-sky-700 disabled:opacity-50 disabled:cursor-not-allowed text-sm"
                   >
                     {minecraftLoading ? "Thinking..." : "Ask"}
                   </button>
@@ -550,7 +550,7 @@ export const ChatUI: React.FC<ChatUIProps> = ({ authToken, preferenceKey }) => {
               )}
 
               {minecraftResult && (
-                <div className="mt-3 text-sm bg-white border border-blue-200 rounded-lg p-3 space-y-2">
+                <div className="mt-3 text-sm bg-white border border-sky-200 rounded-lg p-3 space-y-2">
                   <div>
                     <p className="font-semibold text-gray-900">Answer:</p>
                     <p className="text-gray-800">{minecraftResult.answer}</p>
@@ -888,8 +888,8 @@ export const ChatUI: React.FC<ChatUIProps> = ({ authToken, preferenceKey }) => {
             <div
               className={`max-w-xs lg:max-w-md px-4 py-2 rounded-lg ${
                 message.role === "user"
-                  ? "bg-blue-600 text-white rounded-br-none"
-                  : "bg-gray-100 text-gray-900 rounded-bl-none"
+                  ? "bg-green-700 text-white rounded-br-none"
+                  : "bg-stone-200 text-gray-900 rounded-bl-none"
               }`}
             >
               <p className="text-sm whitespace-pre-wrap break-words">
@@ -918,11 +918,11 @@ export const ChatUI: React.FC<ChatUIProps> = ({ authToken, preferenceKey }) => {
 
         {loading && (
           <div className="flex justify-start">
-            <div className="bg-gray-100 text-gray-900 px-4 py-2 rounded-lg rounded-bl-none">
+            <div className="bg-stone-200 text-gray-900 px-4 py-2 rounded-lg rounded-bl-none">
               <div className="flex space-x-2">
-                <div className="w-2 h-2 bg-gray-500 rounded-full animate-bounce"></div>
-                <div className="w-2 h-2 bg-gray-500 rounded-full animate-bounce delay-100"></div>
-                <div className="w-2 h-2 bg-gray-500 rounded-full animate-bounce delay-200"></div>
+                <div className="w-2 h-2 bg-green-700 rounded-full animate-bounce"></div>
+                <div className="w-2 h-2 bg-green-700 rounded-full animate-bounce delay-100"></div>
+                <div className="w-2 h-2 bg-green-700 rounded-full animate-bounce delay-200"></div>
               </div>
             </div>
           </div>
@@ -939,7 +939,7 @@ export const ChatUI: React.FC<ChatUIProps> = ({ authToken, preferenceKey }) => {
         <div ref={messagesEndRef} />
       </div>
 
-      <div className="border-t border-gray-200/80 p-4 bg-white/90">
+      <div className="border-t border-green-800/40 p-4 bg-green-800/20">
         <form onSubmit={handleSendMessage} className="flex gap-2">
           <textarea
             ref={inputRef}
@@ -949,12 +949,12 @@ export const ChatUI: React.FC<ChatUIProps> = ({ authToken, preferenceKey }) => {
             placeholder="Message... (Shift+Enter for new line)"
             disabled={loading}
             rows={1}
-            className="flex-1 px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 resize-none"
+            className="flex-1 px-4 py-2 border border-green-700/50 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-600 resize-none bg-white/90"
           />
           <button
             type="submit"
             disabled={loading || !input.trim()}
-            className="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
+            className="px-4 py-2 bg-green-700 text-white rounded-lg hover:bg-green-800 disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
           >
             Send
           </button>
